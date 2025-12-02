@@ -1,0 +1,9 @@
+# 중요: 보안 관련 파일 숨기기
+.env
+cookies.txt
+
+# 파이썬 관련 불필요한 파일 숨기기
+venv/
+__pycache__/
+*.pyc
+.DS_Store
